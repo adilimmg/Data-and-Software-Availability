@@ -1,0 +1,6 @@
+"Sig_Category","Severity_Score","Count","Plot_Order"
+"Pathogenic",5,14,8
+"Likely Pathogenic",4,4,6
+"Uncertain",3,91,3
+"Benign/Likely Benign",2,2,1
+"Likely Benign",2,6,2
